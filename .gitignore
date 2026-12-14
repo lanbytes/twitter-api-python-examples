@@ -1,0 +1,4 @@
+*.csv
+article_*.md
+.env
+__pycache__/
