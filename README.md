@@ -45,9 +45,14 @@ Keep the key in an environment variable. Don't commit it or show it in screensho
 - [Look up Twitter user profiles in bulk with Python](https://rapidapi.com/yeahjjyy/api/twitter-api-search-tweets-followers-profiles/tutorials/look-up-twitter-user-profiles-in-bulk-with-python)
 - [Save X (Twitter) articles as Markdown with Python](https://rapidapi.com/yeahjjyy/api/twitter-api-search-tweets-followers-profiles/tutorials/save-x-(twitter)-articles-as-markdown-with-python)
 
-## More endpoints
+## More endpoints & direct API guides
 
-The same API also reads following lists, verified followers, user timelines, tweet replies, quote tweets, retweeters, threads, lists, communities and trending topics. See the [API page](https://rapidapi.com/yeahjjyy/api/twitter-api-search-tweets-followers-profiles) for the full list. The API is run by [Twexapi](https://twexapi.io), which also offers direct access outside RapidAPI.
+The same API also reads following lists, verified followers, user timelines, tweet replies, quote tweets, retweeters, threads, lists, communities and trending topics. See the [RapidAPI listing](https://rapidapi.com/yeahjjyy/api/twitter-api-search-tweets-followers-profiles) for the RapidAPI playground, or use [TwexAPI](https://twexapi.io) directly with pay-as-you-go Credits (20,000 free Credits on signup):
+
+- [Twitter Search API](https://twexapi.io/twitter-search-api) — search posts by keyword, hashtag or Unix date range (`~$0.15` per 1,000 results)
+- [Twitter Followers API](https://twexapi.io/twitter-followers-api) — export followers and following lists as JSON/CSV (`~$0.05` per 1,000 profiles)
+- [Twitter Scraper API](https://twexapi.io/twitter-scraper) & [Tweepy Alternative Guide](https://twexapi.io/tweepy-alternative) — endpoint reference, Python migration examples and per-1,000 pricing
+- [twitterapi.io vs TwexAPI](https://twexapi.io/compare/twitterapi-io-vs-twexapi) & [X API Pricing Calculator](https://twexapi.io/x-api-pricing) — compare monthly workloads against official X API and third-party providers
 
 ## License
 
